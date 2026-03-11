@@ -1,0 +1,11 @@
+﻿using IManager.Web.Models.Configurations;
+
+namespace IManager.Web.Extensions;
+
+public static class ConfigurationExtensions
+{
+    public static void AddConfigurations(this WebApplicationBuilder builder)
+    {
+        builder.Services.Configure<EmailSettings>(builder.Configuration.GetSection("Email"));
+    }
+}
