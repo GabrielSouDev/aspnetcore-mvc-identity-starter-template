@@ -61,7 +61,7 @@ A aplicação estará disponível em `http://localhost:5001`.
 
 1. Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/aspnetcore-mvc-identity-starter-template
+git clone https://github.com/GabrielSouDev/aspnetcore-mvc-identity-starter-template
 cd aspnetcore-mvc-identity-starter-template
 ```
 
@@ -91,7 +91,7 @@ cd aspnetcore-mvc-identity-starter-template
 }
 ```
 
-4. Rode a aplicação (migrations iniciará automaticamente):
+3. Rode a aplicação (migrations iniciará automaticamente):
 ```bash
 dotnet run --project IManager.Web
 ```
