@@ -50,6 +50,9 @@ body {
     font-size: 1.1rem;
     color: #1a1a2e !important;
     letter-spacing: -0.02em;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
     .navbar-brand span {

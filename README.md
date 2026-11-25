@@ -21,7 +21,7 @@ Template ASP.NET MVC utilizando Identity com autenticação por cookie, pronto p
 1. Clone o repositório
 
 ```bash
-git clone https://github.com/GabrielSouDev/aspnetcore-mvc-identity-starter-template
+git clone https://github.com/gabrielsouza-dev/aspnetcore-mvc-identity-starter-template
 cd aspnetcore-mvc-identity-starter-template
 ```
 
@@ -67,7 +67,7 @@ A aplicação estará disponível em `http://localhost:5001`.
 1. Clone o repositório
 
 ```bash
-git clone https://github.com/GabrielSouDev/aspnetcore-mvc-identity-starter-template
+git clone https://github.com/gabrielsouza-dev/aspnetcore-mvc-identity-starter-template
 cd aspnetcore-mvc-identity-starter-template
 ```
 
