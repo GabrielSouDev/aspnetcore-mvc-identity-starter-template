@@ -2,6 +2,8 @@
 
 Template ASP.NET MVC utilizando Identity com autenticação por cookie, pronto para uso com Docker.
 
+> *Este é um snapshot inicial do projeto [IManager](https://github.com/gabrielsouza-dev/IManager).*
+
 ## 🛠 Tecnologias
 
 - ASP.NET Core MVC (.NET 10)
@@ -17,12 +19,14 @@ Template ASP.NET MVC utilizando Identity com autenticação por cookie, pronto p
 **Pré-requisitos:** Docker e Docker Compose instalados.
 
 1. Clone o repositório
+
 ```bash
 git clone https://github.com/GabrielSouDev/aspnetcore-mvc-identity-starter-template
 cd aspnetcore-mvc-identity-starter-template
 ```
 
 2. Renomeie o arquivo `.env.exemple` para `.env` e preencha as variáveis:
+
 ```env
 # ASP.NET
 ASPNETCORE_ENVIRONMENT=Production ou Development
@@ -49,6 +53,7 @@ EMAIL_FROM_EMAIL=noreply@yourdomain.com
 ```
 
 3. Suba os containers:
+
 ```bash
 docker compose up -d
 ```
@@ -60,12 +65,14 @@ A aplicação estará disponível em `http://localhost:5001`.
 **Pré-requisitos:** .NET 10 SDK e PostgreSQL instalados.
 
 1. Clone o repositório
+
 ```bash
 git clone https://github.com/GabrielSouDev/aspnetcore-mvc-identity-starter-template
 cd aspnetcore-mvc-identity-starter-template
 ```
 
 2. Renomeie o arquivo `appsettings.exemple.json` para `appsettings.Development.json` e preencha com suas configurações:
+
 ```json
 {
   "Postgres": {
@@ -92,13 +99,16 @@ cd aspnetcore-mvc-identity-starter-template
 ```
 
 3. Rode a aplicação (migrations iniciará automaticamente):
+
 ```bash
-dotnet run --project IManager.Web
+dotnet run --project StarterTemplate.Web
 ```
 
 > 💡 **Dica:** Se preferir usar o Visual Studio com debug, suba apenas o PostgreSQL com o compose da pasta `Infra-Only-Docker`:
+>
 > ```bash
 > cd Infra-Only-Docker
 > docker compose up -d
 > ```
+>
 > Depois rode a aplicação normalmente pelo Visual Studio. (importante possuir o appsettings.Development.json configurado)

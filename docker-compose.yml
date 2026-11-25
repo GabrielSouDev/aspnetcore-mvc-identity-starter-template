@@ -1,7 +1,7 @@
 services:
-  imanager.web:
-    image: gabrielsouz/imanager:latest-alpine
-    container_name: imanager-mvc
+  startertemplate.web:
+    image: gabrielsouz/starter-template:latest-alpine
+    container_name: starter-template-mvc
     restart: unless-stopped
     build:
       context: .
@@ -48,7 +48,7 @@ services:
       interval: 10s
       timeout: 5s
       retries: 5
-    container_name: imanager.postgres-db 
+    container_name: starter-template.postgres-db 
     restart: always 
     networks: 
       - postgres-net 
